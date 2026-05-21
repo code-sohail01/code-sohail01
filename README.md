@@ -16,9 +16,9 @@
 
 <br/>
 
-<img align="left" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=10B981" width="48%" />
+<img align="left" src="https://github-readme-stats.vercel.app/api?username=code-sohail01&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=10B981" width="48%" />
 
-<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981" width="48%" />
+<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-sohail01&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981" width="48%" />
 
 <br/>
 <br/>
