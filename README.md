@@ -28,6 +28,5 @@
 ### ⚡ Current Trajectory
 * 🔭 Currently building: **IBA CMS Attendance Pro** (Chrome Extension)
 * 🌱 Deep diving into: **Advanced Systems & Technical Architecture**
-* 🎯 Ultimate Goal: **Specialist-level mastery before graduation**
 
 </div>
