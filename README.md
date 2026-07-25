@@ -1,66 +1,30 @@
-<!-- GitHub Streak Tracker (Centered) -->
+# Hi there, I'm Sohail Ahmed! 👋
+
+I am a Computer Science undergraduate at Sukkur IBA University and a Full-Stack Developer. I enjoy building systems, dashboards, and tools that solve real-world problems.
+
+---
+
+### 🚀 Projects I've Built
+
+* **IBA Attendance Pro:** A Google Chrome extension published on the Chrome Web Store.
+* **Mission-Control:** A WhatsApp-integrated life-tracking dashboard application.
+* **Mobile Book-Tracker:** A cross-platform mobile app built with React Native, Node.js, and MongoDB.
+* **Attendance Dashboard System:** A full-stack web application for academic attendance tracking.
+* **C++ Quiz Application:** An interactive terminal-based quiz program.
+
+---
+
+### 📈 GitHub Activity
+
 <div align="center">
   <a href="https://github.com/code-sohail01">
     <img src="https://streak-stats.demolab.com?user=code-sohail01&theme=tokyonight&hide_border=true" alt="GitHub Streak Tracker" />
   </a>
 </div>
 
-<br/><br/>
+---
 
-<!-- Terminal Profile (Left Aligned to preserve spacing) -->
-<pre>
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@&&&&&&&&&&&&&&&&&&&&&&&&@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@&&#######BBBBBBBB#&BGGGGGGBBBB&@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@@@&&&#BBBGGGGBBBBBBBBBBGGGGGGGGGGGBGGGB&@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@&#BGGBBBBBB######BBBBB##B####BBBBBBBBBBBB#&@@@@@@@&&&@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@&BBBBB#####&#####BBBB##&&&#&####B###&&&&&#BPB&&&&&&####&@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@&#BB##B##B##&&&&#####&&####&&&############&&&#BB##BBGBBB#B#&@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@&BB#&&#######&&&&###&&&&###&########BBBB##B#####BBB#BBBB##BBB#&@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@####&&####&&######B####&###&##&&&#######BB##&&##&##PG&##B####BBB##&&@@@@@@@@@@@@@@
-@@@@@@@@@@@@&&&&&####&&&###&&#&##BBBB#####&####&&&&&&&&&&&&&########&##&&#######BBBBB#@@@@@@@@@@@@@@
-@@@@@@@@@@@&&&&&&####&####&&&&&&&###&#BBB#&&&&&&#####&&&&&&&######BBBB##&&&&#######BB&&@@@@@@@@@@@@@
-@@@@@@@@@@@@&&&&##&&#&###&&&&&&&&&&&##B####&&#BBBGPPGPGB#&&&&&&&####BBBB#&&&###########&&@@@@@@@@@@@        sohail@ahmed
-@@@@@@@@@@@@&&&&#&&&&&##&&&&&&&&&&&&###BBGPPP5YJJ???????YGB#&&&###&&&&##G#&#####B###&##B#@@@@@@@@@@@        ------------
-@@@@@@@@@@@@&&&&&&&&&&&&&&&&&&&&&&#BG5J?7!!~~~~~~~~~~~~~!7Y5GB##&&&&&&&&##&&&####&&&&&##&##@@@@@@@@@        Location: ........... Sukkur, Sindh, Pakistan
-@@@@@@@@@@@@@&&&&&&&&&&&&&&&&&&#GP5J?7!~~~~~^^^^^^^^^^^^^~~!7?J5GB##&&&&&&&&&&&&&&&&&&#BBB#@@@@@@@@@        Education: .......... Sukkur IBA University
-@@@@@@@@@@@@@@&&&&&&&&&&&&&&&B5Y?777!!~~~~^^^^^^^^^^^^^^^^^~~~!7?YP#&&&&&&&&&&&####&####B#&@@@@@@@@@        Major: .............. Computer Science
-@@@@@@@@@@@@@@&&&&&&&&&&&&&#B5??7777!!~~~~~~~^^^^^^^^^^^^^~~~~~~!7?5G&@@&&&&&&&###########@@@@@@@@@@        Uptime: ............. 21 years
-@@@@@@@@@@@@@@@@&&&&&&&&&&##G5J?7777!!!!~~~~~~~~~~^^~~~~~~~~~~~~!!7?JP#@@&&&&&&&&#######&@@@@@@@@@@@        Role: ............... Full-Stack Developer
-@@@@@@@@@@@@@@@@&&&&&&&&&&##BPJ?777!!!!~~~~~~~~~~~~~~~~~~~~~~~~~!!!!7?YG&&&&@@&&&&&&&&&&@@@@@@@@@@@@
-@@@@@@@@@@@@@@@&&&&&&&&&&&&#G5J??7!!!~~~~^^^^^^^^^^~~^^^^^^~~~~~!!!!77?YGB#&&&&&&&&&&&@@@@@@@@@@@@@@        Languages.Code: ..... JavaScript, Node.js, C++, React Native
-@@@@@@@@@@@@@@@&&&&&&&&&&&#GYJ??7??JJ??77!~~^^^^^^^^^^^^^^^^^^^~~^~~!7?YB##&&&&&@&&&&&@@@@@@@@@@@@@@        Languages.Web: ...... HTML, CSS, React
-@@@@@@@@@@@@@@&&&&&&&&&&&#5JJ??YPBB######BBPY?!~~~~~~~~~7?JYY555YYJ?!!!?G&&&&&&&&&&&&&&@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@&&&&&&&&@#5YJJ5GGPP55555PPPPGP5J?7777!7?J5GB#&&####BGPY?7?G&&&&&&&&&&&&&&@@@@@@@@@@@@        Hobbies.Hardware: ... Filmmaking, Camera Equipment
-@@@@@@@@@@@@@@@&&&&&&&&&PJJYPGP5YY5YYJ???JYYY55Y?77!!7J55555YJJY555Y5PGJ7?B@&&&&&&&&&&&&&@@@@@@@@@@@        Hobbies.Software: ... Full-Stack Systems, Chrome Extensions
-@@@@@@@@@@@@@@@&&&@@@@@&5JJYY55PPPPPPGGGGPY5YJJY?!~~~?JJJJYJ?777?J555Y55?7J#@&&&&&&&&&&&&@@@@@@@@@@@        Hobbies.Active: ..... Weightlifting, Running, Calisthenics
-@@@@@@@@@@@@@@@&@&#&&&@&PJYJJY55PGBBPPBBBY?JJ?7?7~^^~7?7JYJG&&&GGG555YJJJ7?P@@&&&&&&&&&&@@@@@@@@@@@@
-@@@@@@@@@@@@@&&@&GGGPPB&GYYYJJJJYYYYYYJJ??7!!777!^^^^!!!!77JY55Y5GG5JJ?7777P@@@@&&&&&&@&@@@@@@@@@@@@        Projects.Current.1: . IBA Attendance Pro (Chrome Ext)
-@@@@@@@@@@@@&&&&#Y55YJ5&GYYJ?????777777!!!~!777!~^^^^~!!~~~!7??????777777??G&&###&@@&&@@@@@@@@@@@@@@        Projects.Current.2: . Mission-Control Dashboard
-@@@@@@@@@@@@&&&&#JJJJYP#B5YJ??77!!!~~~~^^~~!77!^^:::^~!!~~^^~~~~~~~~!!!!7??BB5PPP#@@&&&@@@@@@@@@@@@@        Projects.Past.1: .... Attendance Dashboard System
-@@@@@@@@@@@@@&&&&BJJ?Y55#55YJ??7!~~~~~^^^~!7!!!~^^^^^^~~!!~^^^^~~~~~~~!7??J#PYYYY#@@@@@@@@@@@@@@@@@@        Projects.Past.2: .... C++ Quiz Application
-@@@@@@@@@@@@@@@&&@B?7?J?BG5YYJ?7!!!~~~~~~~7J5GGPYJJJYYY?77!~~^^~~~~~!!77?J5BPY??5@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@&@P?JYJ#B5YYYJ?77!!!!!!!!7YPGGGGPPGGB#GY!~!~~~~~~!!77???YGJ?7?J&@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@&&@GYYYB#G5YYJJ???77!!!7?JPBBBBGPPGBBG5?~^^~~~~!!!!7???JGG?J?J#@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@&&@#GG#&B5YYJJJJ??JJ5GGGBBB#BBBBGB##BB5??!~~!!!!!77???5BYJJJB@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@&@@@@&BGP55YYJJYG#&&#BBGPP5YYJ?Y5P5P5YBBP?!!!7777??YB#55P&@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@&&&&&&&BGP5555YYYYJJY5YYYJJJJJ?????JJ5GB##577777?J5P&&@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@&#&&&&&#BGPPPP5YJ?!7????777~~~~!!777777JY55????JYY5B&&&&@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@&#&&&&B&#BGPPPP5Y??7???Y5555YYJJJ?77!!!!7?JJY5YY55G&@&&&&@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@@@@BG&&#GPPPP5J?7????JPGB###BG5????77??JY5555GB&@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@@@@BPB&&#BGGGPYJ77!!!!!77JJ??777777777JYY5PGB#&@@&@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@@@@#5PG#&&#BBBP5J?77!!77!~!!~~~!!!!!7?Y55PG#&#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@@@@#55PGB&&&##BBP555YJJYJJYJJJJJ77!7J5PGGB&&GP@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@&&&&@B5YY5PGB&&&#####BGGPGGBBGGGPPP55PGB###&#PYP@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@&&&&&@G5YYYY5PGB&&&&&&&&##########B###&&&&&&BPYYB&&@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@&&&&&@&P5YYJJJY5PGB##&&&&&&#####&&&&&&&&&&#BPYYYP&&#&@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@&&&&#&#G55YJJJJJJYY5PPGBB######&&&&&&&&##BGPYYYY5B&####&@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@&&&&&#&#GPYJJJJJJJJJYY55PPPPGGGBBBBBBGGGPP5YYYYJY##BB####&@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@&&&&&&&&###B5YYJJ???JJJJJJYY5555555PPP5555YYJJ5Y75#&@&######&&&&&&&&&&@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@&&&&&&&&&&#####BG#G7?????JJJJJJJJJJJYYYYYJJJJJY5J~G#&@@@@&&#######&&&&&&#&&&@@@@@@@@@@@
-@@@@@@@@&&&&&&#&&&&&&&&###&&#P5YJJ?????????JJJJJJJJJ?????JJ5Y~G#&@@@@@@@&&&#####&&&&&&&###&&&&&&##&&
-@@@&&&&&&&&&&&###&&&&&&&&&&@@&&#PJY5??77777????????????7??J5~5#&&&@@@@@&&@@&&####&&&&&&&####&&######
-</pre>
+### 📬 Connect with Me
+
+* **Email:** [dev.sohailahmed@gmail.com](mailto:dev.sohailahmed@gmail.com)
+* **LinkedIn:** [Sohail Ahmed](https://www.linkedin.com/in/sohail-ahmed-3aab5b377/)
