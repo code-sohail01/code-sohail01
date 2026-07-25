@@ -1,32 +1,31 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=435&lines=Computer+Science+Undergrad;Full-Stack+Developer;Specializing+in+Tech+Mastery" alt="Typing SVG" />
+<!-- GitHub Streak Tracker -->
+<a href="https://github.com/code-sohail01">
+  <img src="https://streak-stats.demolab.com?user=code-sohail01&theme=tokyonight&hide_border=true" alt="GitHub Streak Tracker" />
 </a>
 
-<p align="center">
-  Forging multi-disciplinary mastery in code, infrastructure, and complex systems.
-</p>
+<br/><br/>
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,html,css,react,nodejs,python,git,github&theme=dark" />
-  </a>
-</p>
-
-<br/>
-
-<img align="left" src="https://github-readme-stats.vercel.app/api?username=code-sohail01&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=10B981" width="48%" />
-
-<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-sohail01&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=10B981&langs_count=6" width="48%" />
-
-<br clear="both"/>
-<br/>
-
----
-
-### ⚡ Current Trajectory
-* 🔭 Currently building: **IBA CMS Attendance Pro** (Chrome Extension)
-* 🌱 Deep diving into: **Advanced Systems & Technical Architecture**
+<!-- Terminal/Neofetch Profile Aesthetic -->
+<pre>
+         ,@@@@@@@@@@@@@,              sohail@ahmed
+      ,@@@@@@@@@@@@@@@@@@@,           ------------
+    ,@@@@@@@@@@@@@@@@@@@@@@@,         Location: Sukkur, Sindh, Pakistan
+   @@@@@@@@@@@@@@@@@@@@@@@@@@@        Education: Sukkur IBA University
+  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@       Uptime: 21 years
+  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@       Role: Full-Stack Developer
+  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@       
+  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@       Languages.Programming: JavaScript, Node.js, C++, React Native
+   @@@@@@@@@@@@@@@@@@@@@@@@@@@        Languages.Web: HTML, CSS, React
+    `@@@@@@@@@@@@@@@@@@@@@@@'         
+       `@@@@@@@@@@@@@@@@@'            Hobbies.Hardware: Filmmaking, Camera Equipment
+             | | | |                  Hobbies.Software: Full-Stack Systems, Chrome Extensions
+         ____| | | |____              Hobbies.Meatspace: Weightlifting, Running, Calisthenics
+        |               |             
+        |               |             Projects
+        |               |             Current.1: IBA Attendance Pro (Chrome Extension)
+        |_______________|             Current.2: Mission-Control Life Dashboard
+</pre>
 
 </div>
